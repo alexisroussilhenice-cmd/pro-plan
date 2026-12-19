@@ -1,0 +1,255 @@
+import '../domain/camp.dart';
+import '../domain/role.dart';
+
+/// The 33 cards of « Le Village Maudit », in deck order.
+abstract final class RoleCatalog {
+  static const List<Role> all = [
+    Role(
+      id: RoleId.werewolf,
+      number: 1,
+      name: 'Loup-Garou',
+      camp: Camp.wolves,
+      power: 'Chaque nuit, avec la meute, dévore un villageois.',
+      availableInV1: true,
+    ),
+    Role(
+      id: RoleId.bigBadWolf,
+      number: 2,
+      name: 'Grand Méchant Loup',
+      camp: Camp.wolves,
+      power: "Dévore une victime de plus, tant qu'aucun loup n'est mort.",
+    ),
+    Role(
+      id: RoleId.infectedFatherOfWolves,
+      number: 3,
+      name: 'Infect Père des Loups',
+      camp: Camp.wolves,
+      power: 'Une seule fois, change la victime des loups en loup.',
+    ),
+    Role(
+      id: RoleId.villager,
+      number: 4,
+      name: 'Simple Villageois',
+      camp: Camp.village,
+      power: 'Aucun pouvoir. Tes armes : ton flair et ton vote.',
+      availableInV1: true,
+    ),
+    Role(
+      id: RoleId.villagerVillager,
+      number: 5,
+      name: 'Villageois-Villageois',
+      camp: Camp.village,
+      power: 'Ta carte est visible de tous : personne ne doute de toi.',
+    ),
+    Role(
+      id: RoleId.seer,
+      number: 6,
+      name: 'Voyante',
+      camp: Camp.village,
+      power: "Chaque nuit, découvre en secret le rôle d'un joueur.",
+      availableInV1: true,
+    ),
+    Role(
+      id: RoleId.cupid,
+      number: 7,
+      name: 'Cupidon',
+      camp: Camp.village,
+      power: 'La première nuit, lie deux amoureux pour la vie… et la mort.',
+      availableInV1: true,
+    ),
+    Role(
+      id: RoleId.witch,
+      number: 8,
+      name: 'Sorcière',
+      camp: Camp.village,
+      power: 'Une potion pour sauver, une pour tuer. Une fois chacune.',
+      availableInV1: true,
+    ),
+    Role(
+      id: RoleId.hunter,
+      number: 9,
+      name: 'Chasseur',
+      camp: Camp.village,
+      power: 'En mourant, tu emportes un joueur avec toi.',
+      availableInV1: true,
+    ),
+    Role(
+      id: RoleId.littleGirl,
+      number: 10,
+      name: 'Petite Fille',
+      camp: Camp.village,
+      power: 'Espionne les loups la nuit… sans te faire repérer.',
+    ),
+    Role(
+      id: RoleId.savior,
+      number: 11,
+      name: 'Salvateur',
+      camp: Camp.village,
+      power: 'Chaque nuit, protège un joueur contre les loups.',
+    ),
+    Role(
+      id: RoleId.elder,
+      number: 12,
+      name: 'Ancien',
+      camp: Camp.village,
+      power: 'Survit à la première attaque des loups.',
+    ),
+    Role(
+      id: RoleId.scapegoat,
+      number: 13,
+      name: 'Bouc Émissaire',
+      camp: Camp.village,
+      power: "En cas d'égalité au vote, c'est toi qui meurs.",
+    ),
+    Role(
+      id: RoleId.villageIdiot,
+      number: 14,
+      name: 'Idiot du Village',
+      camp: Camp.village,
+      power: 'Éliminé par le vote, tu survis mais tu perds ta voix.',
+    ),
+    Role(
+      id: RoleId.twoSisters,
+      number: 15,
+      name: 'Deux Sœurs',
+      camp: Camp.village,
+      power: 'Elles se connaissent et se concertent la nuit.',
+    ),
+    Role(
+      id: RoleId.threeBrothers,
+      number: 16,
+      name: 'Trois Frères',
+      camp: Camp.village,
+      power: 'Ils se connaissent et se concertent la nuit.',
+    ),
+    Role(
+      id: RoleId.fox,
+      number: 17,
+      name: 'Renard',
+      camp: Camp.village,
+      power: "Flaire trois voisins : sait si un loup s'y cache.",
+    ),
+    Role(
+      id: RoleId.bearTamer,
+      number: 18,
+      name: "Montreur d'Ours",
+      camp: Camp.village,
+      power: "L'ours grogne si un loup est assis à côté de toi.",
+    ),
+    Role(
+      id: RoleId.stutteringJudge,
+      number: 19,
+      name: 'Juge Bègue',
+      camp: Camp.village,
+      power: 'Une fois, lance un second vote dans la même journée.',
+    ),
+    Role(
+      id: RoleId.rustySwordKnight,
+      number: 20,
+      name: "Chevalier à l'Épée Rouillée",
+      camp: Camp.village,
+      power: 'Tué par les loups, tu infectes le premier loup à ta gauche.',
+    ),
+    Role(
+      id: RoleId.raven,
+      number: 21,
+      name: 'Corbeau',
+      camp: Camp.village,
+      power: 'Chaque nuit, désigne un suspect : 2 voix contre lui.',
+    ),
+    Role(
+      id: RoleId.pyromaniac,
+      number: 22,
+      name: 'Pyromane',
+      camp: Camp.loner,
+      power: "Arrose des maisons, puis met le feu à toutes d'un coup.",
+    ),
+    Role(
+      id: RoleId.thief,
+      number: 23,
+      name: 'Voleur',
+      camp: Camp.ambiguous,
+      power: 'La première nuit, échange ta carte contre une carte restante.',
+    ),
+    Role(
+      id: RoleId.devotedServant,
+      number: 24,
+      name: 'Servante Dévouée',
+      camp: Camp.village,
+      power: "Prend le rôle secret d'un joueur éliminé.",
+    ),
+    Role(
+      id: RoleId.actor,
+      number: 25,
+      name: 'Comédien',
+      camp: Camp.village,
+      power: 'Joue tour à tour trois rôles mis de côté.',
+    ),
+    Role(
+      id: RoleId.wildChild,
+      number: 26,
+      name: 'Enfant Sauvage',
+      camp: Camp.ambiguous,
+      power: "Choisis un modèle. S'il meurt, tu deviens loup.",
+    ),
+    Role(
+      id: RoleId.wolfHound,
+      number: 27,
+      name: 'Chien-Loup',
+      camp: Camp.ambiguous,
+      power: 'La première nuit, choisis ton camp : chien ou loup.',
+    ),
+    Role(
+      id: RoleId.whiteWerewolf,
+      number: 28,
+      name: 'Loup-Garou Blanc',
+      camp: Camp.loner,
+      power: 'Chasse avec les loups, mais gagne seul contre tous.',
+    ),
+    Role(
+      id: RoleId.piedPiper,
+      number: 29,
+      name: 'Joueur de Flûte',
+      camp: Camp.loner,
+      power: "Charme deux joueurs par nuit. Gagne s'ils le sont tous.",
+    ),
+    Role(
+      id: RoleId.angel,
+      number: 30,
+      name: 'Ange',
+      camp: Camp.loner,
+      power: "Gagne s'il est éliminé lors du premier vote.",
+    ),
+    Role(
+      id: RoleId.abominableSectarian,
+      number: 31,
+      name: 'Abominable Sectaire',
+      camp: Camp.loner,
+      power: 'Gagne si seul son groupe reste en vie.',
+    ),
+    Role(
+      id: RoleId.gypsy,
+      number: 32,
+      name: 'Gitane',
+      camp: Camp.village,
+      power: 'Certaines nuits, pose une question aux esprits des morts.',
+    ),
+    Role(
+      id: RoleId.ruralGuard,
+      number: 33,
+      name: 'Garde Champêtre',
+      camp: Camp.village,
+      // TODO(design): pouvoir à définir.
+      power: '[POUVOIR À DÉFINIR]',
+    ),
+  ];
+
+  /// Roles that can be dealt in the first version of the game.
+  static final List<Role> v1 = List.unmodifiable(
+    all.where((role) => role.availableInV1),
+  );
+
+  static final Map<RoleId, Role> _byId = {for (final r in all) r.id: r};
+
+  static Role byId(RoleId id) => _byId[id]!;
+}
