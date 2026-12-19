@@ -54,7 +54,7 @@ class DevMenuScreen extends StatelessWidget {
                 const Text('APERÇU DES ÉCRANS', style: AppText.eyebrow),
                 const SizedBox(height: 10),
                 const Text(
-                  'Le Village Maudit',
+                  'Loup Garou',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontFamily: AppFonts.display,

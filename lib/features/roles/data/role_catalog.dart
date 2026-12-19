@@ -1,7 +1,7 @@
 import '../domain/camp.dart';
 import '../domain/role.dart';
 
-/// The 33 cards of « Le Village Maudit », in deck order.
+/// The 33 cards of « Loup Garou », in deck order.
 abstract final class RoleCatalog {
   static const List<Role> all = [
     Role(

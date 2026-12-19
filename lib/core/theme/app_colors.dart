@@ -1,6 +1,6 @@
 import 'dart:ui' show Color;
 
-/// Palette of « Le Village Maudit ».
+/// Palette of « Loup Garou ».
 abstract final class AppColors {
   /// Very dark night blue: card background and deepest sky.
   static const Color night = Color(0xFF060B16);

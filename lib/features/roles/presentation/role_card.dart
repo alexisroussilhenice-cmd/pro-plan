@@ -389,7 +389,7 @@ class _CardBackPainter extends CustomPainter {
     // Title.
     final title = TextPainter(
       text: const TextSpan(
-        text: 'LE VILLAGE MAUDIT',
+        text: 'LOUP GAROU',
         style: TextStyle(
           fontFamily: AppFonts.display,
           fontSize: 13,

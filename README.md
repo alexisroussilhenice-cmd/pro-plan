@@ -1,4 +1,4 @@
-# Le Village Maudit
+# Loup Garou
 
 Le Loup-Garou entre amis, sur téléphone (projet privé).
 

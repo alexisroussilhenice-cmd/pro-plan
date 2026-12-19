@@ -13,16 +13,16 @@ Future<void> main() async {
   await SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.light);
   unawaited(ShaderLibrary.warmUp());
-  runApp(const VillageMauditApp());
+  runApp(const LoupGarouApp());
 }
 
-class VillageMauditApp extends StatelessWidget {
-  const VillageMauditApp({super.key});
+class LoupGarouApp extends StatelessWidget {
+  const LoupGarouApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Le Village Maudit',
+      title: 'Loup Garou',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.dark,
       home: const DevMenuScreen(),
