@@ -13,7 +13,9 @@ lib/
   features/
     roles/     les 33 cartes (données + dessin de la carte)
     reveal/    écran 4 : découverte du rôle en secret
-    dev/       menu provisoire pour essayer les écrans
+    home/      accueil et enchaînement des écrans
+    setup/     joueurs, cartes, meneur
+    game/      règles et écrans de la partie (un seul téléphone)
 assets/roles/  illustrations 01.jpg → 33.jpg (ordre du jeu)
 ```
 

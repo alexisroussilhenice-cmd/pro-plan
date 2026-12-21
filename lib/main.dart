@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'core/shaders/shader_library.dart';
 import 'core/theme/app_theme.dart';
-import 'features/dev/dev_menu_screen.dart';
+import 'features/home/home_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -25,7 +25,7 @@ class LoupGarouApp extends StatelessWidget {
       title: 'Loup Garou',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.dark,
-      home: const DevMenuScreen(),
+      home: const HomeScreen(),
     );
   }
 }
